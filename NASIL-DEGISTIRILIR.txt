@@ -1,0 +1,21 @@
+MARMARAY TREN SİMÜLATÖRÜ — İNDİRME LİNKİNİ DEĞİŞTİRME REHBERİ
+===============================================================
+
+1. "ayarlar.js" dosyasını Not Defteri (Notepad) veya herhangi bir
+   metin düzenleyici ile açın.
+
+2. Şu satırı bulun:
+   indirLinki: "",
+
+3. Tırnak işaretlerinin arasına yeni indirme bağlantınızı yapıştırın.
+   Örnek:
+   indirLinki: "https://siteniz.com/marmaray-indir",
+
+4. İsterseniz aynı dosyadan sürüm numarasını (surum: "v1.3.4") ve
+   buton yazısını da güncelleyebilirsiniz.
+
+5. Dosyayı kaydedin. Sitedeki tüm İndir butonları başka hiçbir dosyaya
+   dokunmanıza gerek kalmadan yeni bağlantıyı açacaktır.
+
+Not: Siteyi internette yayınladıysanız ayarlar.js dosyasını
+güncelledikten sonra güncel klasörü yeniden yayınlamanız yeterlidir.
