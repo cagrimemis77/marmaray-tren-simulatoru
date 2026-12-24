@@ -17,7 +17,7 @@
 
 window.OYUN_AYARLARI = {
   // İndir butonuna tıklandığında açılacak bağlantı (istediğiniz zaman değiştirin)
-  indirLinki: "",
+  indirLinki: "https://drive.google.com/drive/folders/13yM-fBWDlX_K-fYF6wyYJFOUw-CCA3WU?usp=sharing",
 
   // İndir butonlarının üzerinde görünecek yazı
   indirButonYazisi: "Oyunu İndir",
